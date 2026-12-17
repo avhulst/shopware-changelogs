@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-12-17",
   "entries": [
+    {
+      "version": "6.7.17.1",
+      "releasedAt": "2026-12-15",
+      "checkedAt": "2026-12-17",
+      "type": "security",
+      "kurztitel": "Security-Release: 10 hochkritische Advisories (RCE über Twig/Apps/Flow-Trigger, Admin-Takeover, MCP-Endpoint), Asset-Cleanup und Recovery-Rework",
+      "file": "data/2026-12-15-v6.7.17.1.json"
+    },
     {
       "version": "6.7.16.0",
       "releasedAt": "2026-11-02",

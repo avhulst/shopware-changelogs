@@ -1,0 +1,61 @@
+{
+  "version": "6.7.17.1",
+  "releasedAt": "2026-12-15",
+  "checkedAt": "2026-12-17",
+  "type": "security",
+  "kurztitel": "Security-Release: 10 hochkritische Advisories (RCE über Twig/Apps/Flow-Trigger, Admin-Takeover, MCP-Endpoint), Asset-Cleanup und Recovery-Rework",
+  "sources": {
+    "github": "https://github.com/shopware/shopware/releases/tag/v6.7.17.1",
+    "releaseInfo": "https://github.com/shopware/shopware/blob/v6.7.17.1/RELEASE_INFO-6.7.md#67171-upcoming",
+    "changelog": "https://developer.shopware.com/release-notes/6.7/6.7.17.1.html",
+    "advisories": "https://hub.shopware.com/security-advisories"
+  },
+  "releaseInfo": {
+    "file": "release-info/2026-12-15-v6.7.17.1.md",
+    "bereiche": [
+      "Security Fixes (Twig, App system, Store API, Administration Recovery, ACL)"
+    ],
+    "aenderungen": 10
+  },
+  "highlights": {
+    "criticalFixes": [
+      "RCE über Custom Flow Trigger (GHSA-qqj6-2rqf-c3fh)",
+      "RCE über Twig-Methoden-Calls (GHSA-p2rr-2xvw-f4qh)",
+      "RCE durch permissionless App-Templates (GHSA-6799-2cr5-95f5)",
+      "Path Traversal in App-Asset-Publikation (GHSA-8ww6-g4h3-jmqr, GHSA-xc75-x738-4x7w)",
+      "Extern steuerbarer Store-Endpoint (GHSA-hqxv-fg5x-fwvr)",
+      "Admin-Takeover über Recovery-Datensätze (GHSA-r73g-j67f-wc4x, GHSA-78cc-f47c-q89h)",
+      "Checkout-Beschränkungen umgehbar (GHSA-f5mj-jh7f-gpx5)",
+      "MCP-Endpoint ohne Auth (GHSA-6882-8p72-5f2w, nur 6.7.14.0-6.7.17.0)"
+    ],
+    "features": [
+      "Kein neues Feature; reines Security-Release (parallele Fixes: 6.6.10.34, Security Plugin 4.0.21)"
+    ],
+    "core": [
+      "Twig controller() nur für freigegebene Controller (shopware.twig.allowed_controller)",
+      "Twig-Blacklist für magische Methoden, unserialize(), Closure-/Sort-/replaceMatches()-Calls",
+      "App-Assets nur ins eigene Verzeichnis, Dateitypen-Validierung, kein HTML standardmäßig",
+      "core.store.apiUri als managed system config, Änderung nur via shopware.yaml",
+      "Admin-Passwort-Recovery: SHA-256-Verifier statt Token, 30-Minuten-Links, Rate-Limiter shopware.api.rate_limiter.user_recovery_token, neue/Deprecated-APIs (checkToken, getRecoveryByToken, token/check)",
+      "sw-app-user-id-Header-Änderungen werden abgelehnt (USER__USER_CHANGE_NOT_ALLOWED)",
+      "Admin-Store-API-Proxy benötigt sales_channel:read bzw. order:create"
+    ]
+  },
+  "personas": {
+    "entwickler": "Siehe personas/entwickler/2026-12-15-v6.7.17.1.md",
+    "projektmanager": "Siehe personas/projektmanager/2026-12-15-v6.7.17.1.md",
+    "vertrieb": "Siehe personas/vertrieb/2026-12-15-v6.7.17.1.md"
+  },
+  "channels": {
+    "slack": {
+      "file": "kanaele/slack/2026-12-15-v6.7.17.1.md"
+    },
+    "teams": {
+      "file": "kanaele/teams/2026-12-15-v6.7.17.1.md"
+    },
+    "blog": {
+      "file": "kanaele/blog/2026-12-15-v6.7.17.1.md",
+      "hinweis": "Entwurf, nicht ungefragt veröffentlichen"
+    }
+  }
+}
